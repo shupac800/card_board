@@ -2,3 +2,17 @@
 fp-info-cache
 card_board-backups/
 .claude/
+
+# Loose gerber/drill files (use zip archives instead)
+*.gbr
+*.gbrjob
+*.drl
+*.gtl
+*.gbl
+*.gtp
+*.gbp
+*.gto
+*.gbo
+*.gts
+*.gbs
+*.gm1

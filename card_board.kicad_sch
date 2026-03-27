@@ -5,331 +5,7 @@
 	(uuid "bb5b1699-6fca-47c5-95ca-3ee2e8fd58f9")
 	(paper "A4")
 	(lib_symbols
-		(symbol "5x3_pad_array_1"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(property "Reference" "J"
-				(at -1.778 -1.27 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Footprint" "edaFactory:5x3_dual_pad_array"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "5x3_pad_array_1_0_1"
-				(rectangle
-					(start -2.54 -2.54)
-					(end 2.54 -5.08)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "5x3_pad_array_1_1_1"
-				(pin input line
-					(at -5.08 -3.81 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 5.08 -3.81 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "5x3_pad_array_2"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(property "Reference" "J"
-				(at -1.778 -1.27 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Footprint" "edaFactory:5x3_dual_pad_array"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "5x3_pad_array_2_0_1"
-				(rectangle
-					(start -2.54 -2.54)
-					(end 2.54 -5.08)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "5x3_pad_array_2_1_1"
-				(pin input line
-					(at -5.08 -3.81 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 5.08 -3.81 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "5x3_pad_array_3"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(property "Reference" "J"
-				(at -1.778 -1.27 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Footprint" "edaFactory:5x3_dual_pad_array"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "5x3_pad_array_3_0_1"
-				(rectangle
-					(start -2.54 -2.54)
-					(end 2.54 -5.08)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "5x3_pad_array_3_1_1"
-				(pin input line
-					(at -5.08 -3.81 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 5.08 -3.81 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "edaFactory:5x3_pad_array"
-			(pin_numbers
-				(hide yes)
-			)
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -404,7 +80,7 @@
 							)
 						)
 					)
-					(number ""
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -422,7 +98,7 @@
 							)
 						)
 					)
-					(number ""
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -719,77 +395,215 @@
 			(embedded_fonts no)
 		)
 	)
-	(symbol
-		(lib_name "5x3_pad_array_1")
-		(lib_id "edaFactory:5x3_pad_array")
-		(at 100.33 107.95 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "242ff66f-3442-4d5c-b643-4cc984c13825")
-		(property "Reference" "J3"
-			(at 100.33 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+	(junction
+		(at 135.89 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "84bc0cbc-3874-4b2f-b704-ae148c893634")
+	)
+	(junction
+		(at 105.41 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d3e99674-c88f-413f-8dc2-f01a768b1c99")
+	)
+	(junction
+		(at 135.89 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f012a135-a2a2-4d05-bde8-edb577c8ad3f")
+	)
+	(wire
+		(pts
+			(xy 88.9 132.08) (xy 88.9 142.24)
 		)
-		(property "Value" "~"
-			(at 100.33 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(property "Footprint" "edaFactory:5x3_dual_pad_array"
-			(at 100.33 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+		(uuid "0cec04bf-e288-476e-9e16-36a9890dcc45")
+	)
+	(wire
+		(pts
+			(xy 83.82 121.92) (xy 83.82 149.86)
 		)
-		(property "Datasheet" ""
-			(at 100.33 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(property "Description" ""
-			(at 100.33 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
+		(uuid "1cb04b4c-bf5a-4f03-93a5-c5fc7035acfe")
+	)
+	(wire
+		(pts
+			(xy 105.41 121.92) (xy 105.41 102.87)
 		)
-		(pin ""
-			(uuid "9a9f92a3-18c2-4913-9ded-6274e779205f")
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(pin ""
-			(uuid "d6df97b8-30d5-404c-b89b-344186bd8f25")
+		(uuid "225e396c-fa9f-42a5-939c-2625e55e2dce")
+	)
+	(wire
+		(pts
+			(xy 105.41 121.92) (xy 105.41 132.08)
 		)
-		(instances
-			(project "card_board"
-				(path "/bb5b1699-6fca-47c5-95ca-3ee2e8fd58f9"
-					(reference "J3")
-					(unit 1)
-				)
-			)
+		(stroke
+			(width 0)
+			(type default)
 		)
+		(uuid "27112d4f-4526-4968-9f2b-1578e61ea1c1")
+	)
+	(wire
+		(pts
+			(xy 135.89 118.11) (xy 135.89 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45049d5f-344b-470e-b7f9-8e5f09dfc30d")
+	)
+	(wire
+		(pts
+			(xy 92.71 154.94) (xy 92.71 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45f03213-2be3-4bd1-9e93-345b06426521")
+	)
+	(wire
+		(pts
+			(xy 105.41 102.87) (xy 135.89 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e48d8f2-c4ce-4918-ab4d-e8f40149ad0b")
+	)
+	(wire
+		(pts
+			(xy 135.89 109.22) (xy 135.89 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "768ba473-f785-4f58-9c6f-77b642e817f0")
+	)
+	(wire
+		(pts
+			(xy 92.71 162.56) (xy 135.89 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90d8b668-bb1d-4c91-b7d6-15a0ee154c5f")
+	)
+	(wire
+		(pts
+			(xy 107.95 152.4) (xy 125.73 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "926e389b-9866-4cdc-b41c-50e1a3d066cd")
+	)
+	(wire
+		(pts
+			(xy 95.25 121.92) (xy 83.82 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "996ec00e-626a-441c-81fd-f237f738300e")
+	)
+	(wire
+		(pts
+			(xy 125.73 118.11) (xy 125.73 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a07cea16-4914-44f9-bc01-354b6a7e7fbc")
+	)
+	(wire
+		(pts
+			(xy 88.9 132.08) (xy 95.25 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6a86b4f-cab9-4e3a-bc75-7c5fb926acc5")
+	)
+	(wire
+		(pts
+			(xy 107.95 144.78) (xy 111.76 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2d1c640-f626-49e9-a5a3-93f11a3516e2")
+	)
+	(wire
+		(pts
+			(xy 88.9 142.24) (xy 92.71 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b97bfab4-e648-4fd5-8f04-3596119d81bb")
+	)
+	(wire
+		(pts
+			(xy 111.76 109.22) (xy 125.73 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1041930-4fc0-4529-b860-fc07383de4a1")
+	)
+	(wire
+		(pts
+			(xy 111.76 109.22) (xy 111.76 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb8826a5-234a-43dd-be01-18339a84afbb")
+	)
+	(wire
+		(pts
+			(xy 83.82 149.86) (xy 92.71 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee391ebb-b33b-4b54-965b-764099df831e")
+	)
+	(wire
+		(pts
+			(xy 135.89 102.87) (xy 135.89 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8d9e5a1-4e63-4656-ab6d-0e017246ef0b")
 	)
 	(symbol
-		(lib_name "5x3_pad_array_2")
 		(lib_id "edaFactory:5x3_pad_array")
 		(at 100.33 118.11 0)
 		(unit 1)
@@ -798,8 +612,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "289e1cbf-173d-4d74-9726-ebed8c64b493")
-		(property "Reference" "J4"
+		(uuid "242ff66f-3442-4d5c-b643-4cc984c13825")
+		(property "Reference" "J3"
 			(at 100.33 115.57 0)
 			(effects
 				(font
@@ -842,10 +656,78 @@
 				(hide yes)
 			)
 		)
-		(pin ""
+		(pin "1"
+			(uuid "9a9f92a3-18c2-4913-9ded-6274e779205f")
+		)
+		(pin "2"
+			(uuid "d6df97b8-30d5-404c-b89b-344186bd8f25")
+		)
+		(instances
+			(project "card_board"
+				(path "/bb5b1699-6fca-47c5-95ca-3ee2e8fd58f9"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "edaFactory:5x3_pad_array")
+		(at 130.81 114.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "289e1cbf-173d-4d74-9726-ebed8c64b493")
+		(property "Reference" "J4"
+			(at 130.81 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 130.81 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "edaFactory:5x3_dual_pad_array"
+			(at 130.81 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 130.81 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
 			(uuid "57a65ea1-36b6-441c-9c45-af1f01f904aa")
 		)
-		(pin ""
+		(pin "1"
 			(uuid "8d1870ed-dd1e-49cb-b212-75e5429ec749")
 		)
 		(instances
@@ -858,9 +740,8 @@
 		)
 	)
 	(symbol
-		(lib_name "5x3_pad_array_3")
 		(lib_id "edaFactory:5x3_pad_array")
-		(at 100.33 128.27 0)
+		(at 130.81 105.41 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -869,6 +750,74 @@
 		(fields_autoplaced yes)
 		(uuid "42a5146c-ae36-4dee-8e0d-75eef18f70ce")
 		(property "Reference" "J5"
+			(at 130.81 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 130.81 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "edaFactory:5x3_dual_pad_array"
+			(at 130.81 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 130.81 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "17efdf1d-156c-440d-8151-8840adfbd8d7")
+		)
+		(pin "1"
+			(uuid "9c5657b8-c3a9-4ab7-9c5f-d1967be5d2ec")
+		)
+		(instances
+			(project "card_board"
+				(path "/bb5b1699-6fca-47c5-95ca-3ee2e8fd58f9"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "edaFactory:5x3_pad_array")
+		(at 100.33 128.27 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a38060cf-3115-48b7-8974-f3167408d811")
+		(property "Reference" "J2"
 			(at 100.33 125.73 0)
 			(effects
 				(font
@@ -911,78 +860,10 @@
 				(hide yes)
 			)
 		)
-		(pin ""
-			(uuid "17efdf1d-156c-440d-8151-8840adfbd8d7")
-		)
-		(pin ""
-			(uuid "9c5657b8-c3a9-4ab7-9c5f-d1967be5d2ec")
-		)
-		(instances
-			(project "card_board"
-				(path "/bb5b1699-6fca-47c5-95ca-3ee2e8fd58f9"
-					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "edaFactory:5x3_pad_array")
-		(at 100.33 97.79 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a38060cf-3115-48b7-8974-f3167408d811")
-		(property "Reference" "J2"
-			(at 100.33 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "~"
-			(at 100.33 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "edaFactory:5x3_dual_pad_array"
-			(at 100.33 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 100.33 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 100.33 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin ""
+		(pin "1"
 			(uuid "bdff2434-2bde-4cdc-95cf-cda890c52223")
 		)
-		(pin ""
+		(pin "2"
 			(uuid "97360efc-b05f-4c68-bcd4-df25dec86ff3")
 		)
 		(instances
@@ -996,7 +877,7 @@
 	)
 	(symbol
 		(lib_id "edaFactory:CEP_012_156")
-		(at 140.97 88.9 0)
+		(at 100.33 148.59 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1005,7 +886,7 @@
 		(fields_autoplaced yes)
 		(uuid "e8a2cbd5-8ae5-4f00-b1c3-4f2255813e5b")
 		(property "Reference" "J1"
-			(at 140.97 76.2 0)
+			(at 100.33 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1013,7 +894,7 @@
 			)
 		)
 		(property "Value" "CEP_012_156"
-			(at 140.97 78.74 0)
+			(at 100.33 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1021,7 +902,7 @@
 			)
 		)
 		(property "Footprint" "edaFactory:CEP_012_156"
-			(at 140.97 88.9 0)
+			(at 100.33 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1030,7 +911,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 88.9 0)
+			(at 100.33 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1039,7 +920,7 @@
 			)
 		)
 		(property "Description" "12-pos card edge pad array, 3.96mm (0.156') pitch, mates with EDAC 305-012"
-			(at 140.97 88.9 0)
+			(at 100.33 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
